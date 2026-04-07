@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: vibrant-lewin-e0b33b90b9-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: vibrant-lewin-e0b33b90b9
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
